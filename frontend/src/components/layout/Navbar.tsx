@@ -70,6 +70,11 @@ export default function Navbar() {
 					className="group flex items-center gap-3 text-left"
 					aria-label="Go to home section"
 				>
+					<img	
+						src="/images/logo.png"
+						alt="Alvion Travels logo"
+						className="h-9 w-9 object-contain sm:h-10 sm:w-10"
+					/>
 					
 					<span className="flex flex-col leading-tight text-[var(--text-light)]">
 						<span className="font-display text-base font-semibold tracking-wide text-white sm:text-lg">
