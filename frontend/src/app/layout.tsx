@@ -15,6 +15,14 @@ export const metadata: Metadata = {
   title: "Alvion Travels | Explore Beyond, beautifully planned",
   description:
     "Alvion Travels creates considered, memorable journeys for curious travellers around the world.",
+  authors: [
+    {
+      name: "Ayman Khan",
+      url: "https://www.linkedin.com/in/ayman-khan-82045935b",
+    },
+  ],
+  creator: "Ayman Khan",
+  publisher: "Alvion Travels",
   openGraph: {
     title: "Alvion Travels | Explore Beyond, beautifully planned",
     description:
@@ -37,19 +45,41 @@ export const metadata: Metadata = {
     title: "Alvion Travels | Explore Beyond, beautifully planned",
     description:
       "Alvion Travels creates considered, memorable journeys for curious travellers around the world.",
+    creator: "@AK475823",
     images: ["/images/hero-maldives.png"],
   },
 };
+
 // Root HTML wrapper for all rendered content.
 export default function RootLayout({
   children,
 }: Readonly<{
   children: React.ReactNode;
 }>) {
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    name: "Alvion Travels",
+    url: "https://www.alviontravels.in",
+    author: {
+      "@type": "Person",
+      name: "Ayman Khan",
+      url: "https://www.linkedin.com/in/ayman-khan-82045935b",
+      sameAs: [
+        "https://www.linkedin.com/in/ayman-khan-82045935b",
+        "https://x.com/AK475823",
+      ],
+    },
+  };
+
   return (
     <html lang="en" className="h-full antialiased">
       {/* Application content */}
       <body className="min-h-full">
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+        />
         {children}
         <Analytics />
       </body>
