@@ -227,4 +227,4 @@ Production environment variables and database credentials should be configured t
 
 All rights reserved.
 
-This project is developed for Alvion Travels. Reuse, redistribution, or commercial use requires authorization from the project owner.
+This project is developed for Alvion Travels. Reuse, redistribution, or commercial use requires authorization from the project owner. 
